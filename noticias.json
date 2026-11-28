@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Economia",
+    "date": "2026-11-28",
+    "title": "Arroz e feijão perdem quase metade do peso no gasto com comida em casa",
+    "lead": "Pesquisa do IBGE mostra que, em pouco mais de duas décadas, a fatia caiu de 10,4% para 5,4%, enquanto os pratos prontos quase dobraram.",
+    "body": [
+      "O grupo de alimentos do arroz e do feijão respondia por 10,4% do que as famílias gastavam com comida em casa em 2002-2003. Na Pesquisa de Orçamentos Familiares (POF) de 2024-2025, divulgada pelo IBGE na sexta-feira (27), essa parcela ficou em 5,4%. No mesmo período, os alimentos preparados, como marmitas e refeições prontas compradas para comer em casa, subiram de 2,3% para 4,2%.",
+      "Hoje, cada família gasta em média R$ 1.113 por mês com alimentação, sendo R$ 755,37 com comida em casa. Desse valor, R$ 24,01 vão para o arroz e R$ 10,52 para o feijão, contra R$ 31,36 dos pratos prontos. As frutas também ganharam espaço e chegaram a 6%. Carnes e pescados seguem na liderança, com R$ 154,50 por mês. Para supermercados, restaurantes e delivery, o dado mostra uma procura maior por praticidade."
+    ],
+    "src": "IBGE, via g1",
+    "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/28/ibge-gastos-com-alimentacao.ghtml"
+  },
+  {
     "ed": "Negócios",
     "date": "2026-11-28",
     "title": "Black Friday: vendas online somam R$ 5,45 bi na sexta, alta de 3%",
