@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Negócios",
+    "date": "2026-11-29",
+    "title": "Serpro vai investir R$ 3 bi em dois data centers até 2028",
+    "lead": "A estatal quer dar conta do volume de dados da reforma tributária e reduzir o processamento feito fora do país.",
+    "body": [
+      "O Serpro, empresa pública que cuida dos sistemas digitais do governo federal, vai construir dois novos data centers até 2028, um em Brasília e outro em São Paulo. O custo estimado é de R$ 3 bilhões, pagos com o orçamento da própria estatal. A obra em Brasília já começou e, quando pronta, terá capacidade de 12 megawatts, seis vezes a atual. Segundo o presidente da empresa, Wilton Mota, hoje 60% do processamento do Serpro é feito fora do Brasil.",
+      "O motivo principal é a reforma tributária, que deve gerar 110 bilhões de transações por ano, mais do que o Pix, ou de 18 mil a 20 mil por segundo. O cashback para famílias de menor renda deve começar em janeiro de 2027. Já o split payment, que recolhe o imposto automaticamente no pagamento, está em teste com 20 empresas e tem início previsto para agosto, dependendo de regras da Receita e da adaptação dos bancos."
+    ],
+    "src": "Folha de S.Paulo",
+    "url": "https://c-level.folha.uol.com.br/ia/2026/11/serpro-vai-construir-dois-data-centers-a-r-3-bi-para-processar-informacoes-da-reforma-tributaria-diz-presidente.shtml"
+  },
+  {
     "ed": "Política",
     "date": "2026-11-29",
     "title": "Receita descarta adiar a reforma tributária e não multará erro de boa-fé",
