@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Negócios",
+    "date": "2026-11-29",
+    "title": "Pluxee cancela cartões virtuais após acesso indevido a dados de clientes",
+    "lead": "Nome, CPF e número do cartão foram expostos; saldos e cartões físicos não foram afetados.",
+    "body": [
+      "A Pluxee, empresa de vale-refeição e vale-alimentação, identificou em 25 de novembro um acesso não autorizado a parte dos seus sistemas e avisou os usuários por e-mail no sábado (28). Segundo a empresa, os dados atingidos são nome do titular, CPF e número do cartão. Senhas e biometria não foram acessadas, e ela diz não ter encontrado fraudes até agora. O número de pessoas afetadas ainda está sendo levantado.",
+      "Por precaução, a Pluxee cancelou os cartões virtuais que podem ter sido expostos. Quem compra online com o benefício precisa gerar um novo cartão virtual no aplicativo e trocar os dados de pagamento nos sites e apps onde o antigo estava salvo. Os saldos e os créditos seguem normais, e o cartão físico continua funcionando. O caso foi comunicado à Autoridade Nacional de Proteção de Dados (ANPD), e a empresa orienta desconfiar de mensagens e ligações que peçam senhas ou códigos."
+    ],
+    "src": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca"
+  },
+  {
     "ed": "Política",
     "date": "2026-11-29",
     "title": "Prazo para renegociar dívidas com o Ibama com até 50% de desconto acaba na segunda",

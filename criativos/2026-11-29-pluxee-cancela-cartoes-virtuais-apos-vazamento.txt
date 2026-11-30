@@ -1,0 +1,8 @@
+A Pluxee cancelou cartões virtuais de vale-refeição e alimentação depois de um acesso indevido aos seus sistemas. 🔒
+
+Foram expostos nome, CPF e número do cartão, mas não senhas nem biometria. Saldos e cartões físicos não foram afetados. Para voltar a comprar online, é preciso gerar um novo cartão virtual no aplicativo.
+
+Fonte: Agência Brasil
+Leia mais em nrnews.vercel.app
+
+#negocios #seguranca #beneficios #valerefeicao #nrnews
