@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Economia",
+    "date": "2026-11-30",
+    "title": "Brasil abre só 3.271 vagas formais em outubro, pior outubro desde 2020",
+    "lead": "O saldo do Caged foi o menor para outubro na série atual e o mais fraco de 2026 até agora.",
+    "body": [
+      "O país teve 2.107.702 contratações e 2.104.431 demissões com carteira assinada em outubro, um saldo de 3.271 vagas, segundo o Caged, do Ministério do Trabalho e Emprego. Em setembro, o saldo tinha sido de 121,3 mil vagas. Serviços (+28.289) e comércio (+12.595) contrataram mais do que demitiram; construção (-15.486), indústria (-11.764) e agropecuária (-10.359) fecharam vagas.",
+      "No ano, foram 1,26 milhão de vagas, e o total de empregos formais está em 48,4 milhões, recorde da série. O ministro Luiz Marinho atribuiu a freada aos juros altos e negou relação com o fim da escala 6x1. A série atual começou em 2020, o que impede comparar com anos anteriores."
+    ],
+    "src": "Ministério do Trabalho, via Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro"
+  },
+  {
     "ed": "Negócios",
     "date": "2026-11-30",
     "title": "Braço do Banco Mundial investe US$ 80 milhões na Porto Saúde",
