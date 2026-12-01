@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Economia",
+    "date": "2026-12-01",
+    "title": "Aluguel de sala comercial sobe 12,04% em um ano, maior alta desde 2013",
+    "lead": "Locação avançou muito acima da inflação, enquanto o preço de venda desses imóveis subiu só 2,29%.",
+    "body": [
+      "O preço pedido no aluguel de salas e conjuntos comerciais de até 200 m² subiu 12,04% nos 12 meses até outubro, segundo o Índice FipeZAP, que acompanha anúncios em dez cidades. É a maior alta acumulada desde janeiro de 2013, início da série. No mesmo período, o IPCA ficou em 4,63% e o IGP-M, usado em muitos contratos, em 5,24%. Já o preço de venda dessas salas avançou 2,29%.",
+      "Segundo o Grupo OLX, que faz o índice com a Fipe, empresas de comércio e serviços têm preferido alugar para abrir ou ampliar operações, enquanto os juros altos freiam a compra. Em São Paulo, o metro quadrado do aluguel chegou a R$ 63,47; na média das cidades, foi de R$ 55,37. Quem compra para alugar teve retorno médio de 7,76% ao ano. O índice considera só novos anúncios, não os reajustes de contratos em vigor."
+    ],
+    "src": "FipeZAP, via Folha de S.Paulo",
+    "url": "https://www1.folha.uol.com.br/mercado/2026/12/aluguel-de-salas-comerciais-tem-maior-alta-acumulada-em-13-anos.shtml"
+  },
+  {
     "ed": "Negócios",
     "date": "2026-12-01",
     "title": "Conta da Sabesp sobe 6,2% em 2027, com R$ 4 bi do governo de SP",
