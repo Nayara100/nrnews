@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Economia",
+    "date": "2026-12-03",
+    "title": "Produção industrial cai 0,2% em outubro e fica abaixo do pré-pandemia",
+    "lead": "Na comparação com outubro de 2025, a indústria encolheu 2,8%, segundo o IBGE.",
+    "body": [
+      "A indústria brasileira produziu 0,2% menos em outubro do que em setembro, segundo a Pesquisa Industrial Mensal do IBGE, divulgada nesta quinta-feira (3). Desde maio, a perda acumulada chega a 4,5%, o que apagou o avanço dos quatro primeiros meses do ano. Na comparação com outubro de 2025, o recuo foi de 2,8%, e o setor voltou a ficar abaixo do nível de fevereiro de 2020, algo que não acontecia desde maio de 2024.",
+      "A queda atingiu 15 dos 25 ramos pesquisados. Metalurgia (-3,4%) e veículos (-2,0%) pesaram mais; os bens de consumo duráveis caíram 2,6%. Segundo o IBGE, os juros altos encarecem o crédito, elevam o endividamento e a inadimplência e reduzem a renda disponível, o que freia investimento e consumo. No ano, a produção acumula queda de 0,1%."
+    ],
+    "src": "IBGE, via Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro"
+  },
+  {
     "ed": "Negócios",
     "date": "2026-12-03",
     "title": "1º leilão de baterias do país atrai R$ 14,9 bi em 69 projetos",
