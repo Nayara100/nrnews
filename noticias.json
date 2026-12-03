@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Marketing",
+    "date": "2026-12-03",
+    "title": "Brasil lidera uso de dados no marketing na América Latina, diz estudo",
+    "lead": "Empresas no país usam plataformas de dados de clientes duas vezes mais que a média dos vizinhos.",
+    "body": [
+      "Um estudo da NTT DATA com oito unidades do IAB ouviu 775 marcas e anunciantes de 10 países da região. No Brasil, 66% das empresas usam plataformas de dados de clientes (CDPs), contra 30% nos outros mercados. Os data lakes estão em 60% das companhias brasileiras e em 38% das demais.",
+      "A diferença também aparece na medição de resultados: 33% das empresas no Brasil fazem análises avançadas, ante 15% na América Latina. Os testes de incrementalidade, que medem o efeito real de uma campanha, são usados por 33% aqui e por 19% na média da região. No uso de IA, os destaques são geração de conteúdo e design (69%) e atendimento por conversa (45%)."
+    ],
+    "src": "NTT DATA, via Meio & Mensagem",
+    "url": "https://www.meioemensagem.com.br/marketing/brasil-se-destaca-na-adocao-de-tecnologias-no-marketing"
+  },
+  {
     "ed": "Economia",
     "date": "2026-12-03",
     "title": "Produção industrial cai 0,2% em outubro e fica abaixo do pré-pandemia",
