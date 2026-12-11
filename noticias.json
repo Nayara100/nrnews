@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Economia",
+    "date": "2026-12-11",
+    "title": "Inflação sobe 0,36% em novembro e chega a 4,82% em 12 meses",
+    "lead": "Alimentos tiveram a maior alta desde abril de 2022, com o tomate subindo 43,36% no mês, segundo o IBGE.",
+    "body": [
+      "O IPCA, índice oficial de inflação, ficou em 0,36% em novembro, depois de 0,14% em outubro, informou o IBGE nesta sexta-feira (11). Em 12 meses, a alta chega a 4,82%, acima do teto da meta do governo, de 4,5%, pelo terceiro mês seguido. É o maior acumulado desde setembro de 2025. Para fechar 2026 dentro do teto, a inflação de dezembro não pode passar de 0,03%.",
+      "O grupo alimentação e bebidas subiu 1,70% e respondeu sozinho pelos 0,36 ponto percentual do índice. O tomate foi o item que mais pesou, com alta de 43,36% no mês e de 172,04% no ano, seguido pelas carnes (3,54%) e pela cebola (18,40%). O IBGE atribui a falta de oferta ao clima, efeito do El Niño. Do outro lado, as promoções da Black Friday derrubaram os preços de vestuário, artigos de residência e saúde e cuidados pessoais. Na quarta-feira, o Banco Central manteve a Selic em 13,75% ao ano."
+    ],
+    "src": "IBGE, via Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos"
+  },
+  {
     "ed": "Negócios",
     "date": "2026-12-11",
     "title": "iFood quer 10 milhões de entregas por mês fora da comida em 2027",
