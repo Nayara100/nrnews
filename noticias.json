@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Negócios",
+    "date": "2026-12-11",
+    "title": "Brasil passa de 34 mil pontos de recarga para carro elétrico",
+    "lead": "Carregadores rápidos já são 42,5% da rede e responderam por 72,2% da expansão entre agosto e novembro.",
+    "body": [
+      "O país tem hoje 34.260 conectores de recarga para veículos elétricos e eletrificados, segundo levantamento da Associação Brasileira do Veículo Elétrico (ABVE) com a startup Tupi Mobilidade. Desses, 14.570 são de corrente contínua, usados na recarga rápida, o que equivale a 42,5% do total. Entre agosto e novembro, 72,2% dos novos pontos instalados foram desse tipo. Na comparação com agosto de 2025, a rede mais que dobrou (+103%) e os conectores rápidos cresceram 3,8 vezes.",
+      "Os pontos estão em 2.036 municípios, alta de 41% na cobertura desde agosto, e 1.298 cidades já têm ao menos um carregador rápido. No Norte, a recarga rápida representa 62% da rede; no Nordeste, 55%; no Sudeste, 31%. O estudo conta conectores, e não estações, porque um equipamento moderno pode atender vários carros ao mesmo tempo. Na prática, a expansão da recarga rápida favorece quem roda muito, como frotas, taxistas e motoristas de aplicativo."
+    ],
+    "src": "ABVE, via NeoFeed",
+    "url": "https://neofeed.com.br/negocios/brasil-chega-a-342-mil-pontos-de-recarga-para-carros-eletricos-e-mais-de-40-ja-sao-rapidos/"
+  },
+  {
     "ed": "Política",
     "date": "2026-12-11",
     "title": "Aneel aprova conta de luz por horário para comércios a partir de 2028",
