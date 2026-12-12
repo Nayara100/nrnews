@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Marketing",
+    "date": "2026-12-12",
+    "title": "44% dos brasileiros começam a busca por presente de Natal na IA",
+    "lead": "Pesquisa da Criteo mostra que a inteligência artificial passou sites de lojas e buscadores como primeiro passo das compras de fim de ano no Brasil.",
+    "body": [
+      "A Criteo, empresa de tecnologia de publicidade digital, ouviu 10,5 mil consumidores sobre as compras de fim de ano. No Brasil, 44% dizem que usam ferramentas de inteligência artificial generativa para começar a procurar presentes. A média global é de 27%, e o índice brasileiro foi o maior entre os mercados analisados. Depois vêm sites e aplicativos de varejistas (35%), buscadores (33%), lojas físicas (32%) e sites de marcas (30%). Cada pessoa podia marcar até três opções.",
+      "O levantamento também mostra um consumidor disposto a gastar: 92% dos brasileiros costumam comprar presentes na temporada, 84% vão procurar descontos e 68% pretendem gastar mais nas compras online do que no ano passado, contra 44% na média global. Para marcas e varejistas, o recado é estar presente nos vários canais que o cliente consulta antes de decidir."
+    ],
+    "src": "Criteo, via Exame",
+    "url": "https://exame.com/invest/minhas-financas/brasileiros-usam-ia-para-buscar-presentes-natal/"
+  },
+  {
     "ed": "Economia",
     "date": "2026-12-12",
     "title": "Prévia do PIB do Banco Central sobe 0,1% em outubro",
