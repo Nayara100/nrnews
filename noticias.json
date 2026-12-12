@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Economia",
+    "date": "2026-12-12",
+    "title": "Prévia do PIB do Banco Central sobe 0,1% em outubro",
+    "lead": "O IBC-Br volta a crescer depois da queda de setembro, mas fica 0,7% abaixo de outubro de 2025.",
+    "body": [
+      "A atividade econômica do país cresceu 0,1% em outubro em relação a setembro, segundo o IBC-Br, índice do Banco Central visto como prévia do PIB. Em setembro, o indicador tinha caído 0,2%. Na comparação com outubro do ano passado, houve recuo de 0,7%. De janeiro a outubro, a alta acumulada é de 1,2%.",
+      "No mês, a indústria caiu 0,2%, a agropecuária recuou 0,1% e os serviços ficaram estáveis. No trimestre de agosto a outubro, o índice ficou 0,4% abaixo do período de maio a julho. O IBC-Br é um dos dados usados pelo BC para decidir a taxa de juros. O resultado oficial do PIB é calculado pelo IBGE, com outra metodologia."
+    ],
+    "src": "Banco Central, via Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/atividade-economica-cresce-01-em-outubro-informa-bc"
+  },
+  {
     "ed": "Negócios",
     "date": "2026-12-11",
     "title": "Brasil passa de 34 mil pontos de recarga para carro elétrico",
