@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Economia",
+    "date": "2026-12-13",
+    "title": "Brasileiro deve comer 29,7 kg de carne bovina e 45,7 kg de frango em 2027",
+    "lead": "Projeção do Itaú BBA indica menos boi e mais frango no prato, com a oferta de carne bovina em queda e o preço subindo.",
+    "body": [
+      "O consumo de carne bovina por pessoa no Brasil deve recuar de 32,2 kg em 2025 para 31,4 kg em 2026 e 29,7 kg em 2027, segundo relatório da Consultoria Agro do Itaú BBA. No frango, o caminho é o inverso: 42,8 kg em 2025, 44,2 kg em 2026 e 45,7 kg em 2027, o maior volume da série do banco.",
+      "A queda vem do ciclo da pecuária: com o bezerro valorizado, os criadores seguram vacas e novilhas nas fazendas, e sobra menos gado para o abate. A produção de carne bovina deve cair de 11,1 milhões de toneladas em 2025 para 10,4 milhões em 2027, enquanto a de frango sobe de 14,3 milhões para 15,8 milhões. O frango segue mais barato, mas a vantagem diminui: em 2020, um quilo de dianteiro bovino valia 3,1 kg de frango; em 2027, deve valer 1,7 kg."
+    ],
+    "src": "Itaú BBA, via g1",
+    "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml"
+  },
+  {
     "ed": "Negócios",
     "date": "2026-12-13",
     "title": "Xeque Mate deve produzir 16 milhões de litros em 2026, alta de 70%",
