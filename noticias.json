@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Política",
+    "date": "2026-12-13",
+    "title": "Reforma tributária obriga revisão de 218 mil contratos do governo",
+    "lead": "Acordos com fornecedores somam R$ 538 bilhões por ano, e o TCU já definiu critérios para a revisão dos preços.",
+    "body": [
+      "O governo federal vai precisar revisar os valores de mais de 218 mil contratos de serviços e compras, como limpeza, vigilância, manutenção e tecnologia. O motivo é a reforma tributária: a partir de janeiro, as compras públicas passam a ter alíquota reduzida de 6,3% na soma dos novos tributos (CBS e IBS), contra 10,5% para os demais itens. Os contratos somam R$ 538 bilhões por ano, segundo o Ministério da Gestão (MGI).",
+      "Pelos cálculos do TCU, contratos com grandes empresas tendem a ficar mais baratos, e os de empresas do Simples Nacional devem manter os preços. Já prestadores de médio porte, em serviços em que a mão de obra passa de cerca de 70% do custo, podem ter aumento. Na prática, o fornecedor que pedir reajuste terá de provar o impacto real dos tributos, e o governo também deve revisar contratos em que houver economia."
+    ],
+    "src": "Folha de S.Paulo",
+    "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-federal-tera-de-revisar-mais-de-218-mil-contratos-com-valor-de-r-538-bi-devido-a-reforma-tributaria.shtml"
+  },
+  {
     "ed": "Marketing",
     "date": "2026-12-12",
     "title": "Idec pede ao MPF investigação de anúncios de Sadia, Seara e Aurora",
