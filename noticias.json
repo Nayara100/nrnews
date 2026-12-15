@@ -1,5 +1,17 @@
 [
   {
+    "ed": "Política",
+    "date": "2026-12-15",
+    "title": "Congresso eleva em R$ 15,1 bi a receita prevista no Orçamento de 2027",
+    "lead": "Valor reflete as novas cobranças do ajuste fiscal, mas fica R$ 6,9 bilhões abaixo do que a Fazenda esperava.",
+    "body": [
+      "A Comissão Mista de Orçamento aprovou na segunda-feira (14) uma revisão que soma R$ 15,1 bilhões à arrecadação prevista para 2027. A maior parte vem da Cide-Digital, a contribuição de 5% sobre a receita de grandes empresas de tecnologia, com R$ 7 bilhões. A alta da CSLL dos bancos, de 20% para 25%, deve render R$ 4 bilhões; o Imposto de Renda sobre LCI, LCA, CRI, CRA, fundos imobiliários e Fiagro, R$ 2,5 bilhões; e a fatia maior do Sistema S que fica com a União, R$ 1,5 bilhão.",
+      "Ao lançar o pacote, o governo contava com R$ 22 bilhões. A diferença se explica pelas mudanças feitas no Congresso e por contas mais conservadoras do relator. As cobranças não valem de imediato: a Cide-Digital e a nova CSLL só começam 90 dias depois da sanção, e o IR sobre investimentos atinge apenas títulos emitidos a partir de 2027."
+    ],
+    "src": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi"
+  },
+  {
     "ed": "Marketing",
     "date": "2026-12-14",
     "title": "Cade abre processo contra a Meta por barrar IAs rivais no WhatsApp",
